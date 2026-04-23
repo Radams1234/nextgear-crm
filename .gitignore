@@ -1,0 +1,7 @@
+node_modules/
+data/scraper-preview.json
+data/scraper-history.json
+.env
+*.pyc
+__pycache__/
+dist/
